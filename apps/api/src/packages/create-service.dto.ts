@@ -1,5 +1,5 @@
 import { IsString, IsNumber, IsEnum, IsBoolean, IsOptional } from 'class-validator';
-import { ServiceType } from '../../generated/client';
+import { ServiceType } from '@prisma/client';
 
 export class CreateServiceDto {
   @IsString() name!: string;

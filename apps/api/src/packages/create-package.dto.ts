@@ -1,5 +1,5 @@
 import { IsString, IsEnum, IsInt, IsNumber, Min, IsOptional } from 'class-validator';
-import { PackageTier, CitySequence } from '../../generated/client';
+import { PackageTier, CitySequence } from '@prisma/client';
 
 export class CreatePackageDto {
   @IsString()

@@ -1,5 +1,5 @@
 import { IsEmail, IsString, MinLength, IsEnum } from 'class-validator';
-import { Role } from '../../generated/client';
+import { Role } from '@prisma/client';
 
 export class RegisterDto {
   @IsEmail()
