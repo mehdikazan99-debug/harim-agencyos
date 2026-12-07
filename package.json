@@ -1,16 +1,18 @@
 {
-    "name":  "harim-agencyos",
-    "version":  "0.0.0",
-    "private":  true,
-    "packageManager":  "pnpm@12.25.1",
-    "scripts":  {
-                    "dev:api":  "pnpm --filter api start:dev",
-                    "dev:web":  "pnpm --filter web dev",
-                    "db:up":  "docker compose up -d",
-                    "db:down":  "docker compose down",
-                    "db:logs":  "docker compose logs -f",
-                    "prisma:migrate":  "pnpm --filter api prisma migrate dev",
-                    "prisma:studio":  "pnpm --filter api prisma studio",
-                    "prisma:generate":  "pnpm --filter api prisma generate"
-                }
+  "name": "harim-agencyos",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@12.25.1",
+  "scripts": {
+    "dev:api": "pnpm --filter api start:dev",
+    "dev:web": "pnpm --filter web dev",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:logs": "docker compose logs -f",
+    "prisma:migrate": "pnpm --filter api prisma migrate dev",
+    "prisma:studio": "pnpm --filter api prisma studio",
+    "prisma:generate": "pnpm --filter api prisma generate",
+    "build": "pnpm --filter api build",
+    "start": "node apps/api/dist/main.js"
+  }
 }
